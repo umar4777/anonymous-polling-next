@@ -1,0 +1,7 @@
+<!-- logo-checked-bubble.svg -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" role="img" aria-labelledby="titleCheckBubble">
+  <title id="titleCheckBubble">Checked Bubble Logo</title>
+  <rect x="4" y="8" width="72" height="52" rx="8" fill="#10b981"></rect>
+  <path d="M18 60c0 4.4 3.6 8 8 8h28l10 8V68c0-4.4-3.6-8-8-8H26c-4.4 0-8-3.6-8-8z" fill="#059669"></path>
+  <path d="M28 28l8 8 16-16" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"></path>
+</svg>
