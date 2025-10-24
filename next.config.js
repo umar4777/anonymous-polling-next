@@ -1,14 +1,8 @@
+// next.config.js - FINAL VERSION
 /** @type {import('next').NextConfig} */
 const nextConfig = {
-  output: 'standalone', // ❌ remove 'export'
-  images: {
-    remotePatterns: [
-      {
-        protocol: 'https',
-        hostname: 'firebasestorage.googleapis.com',
-      },
-    ],
-  },
-};
+  // Koi output export nahi - simple rakhein
+  trailingSlash: true,
+}
 
-export default nextConfig;
+module.exports = nextConfig
